@@ -1,5 +1,17 @@
 # README
 
+## Papers
+
+Papers at the NeurIPS 2026 workshops. A title links to its OpenReview page where that page is public.
+
+| Workshop | Paper |
+| --- | --- |
+| Robot Learning with World Models | Latency Is Part of the World Model |
+| Physical Understanding for Decision-Making | [Inter-Sensor Delay as a Learnable Physical Characteristic](https://openreview.net/forum?id=d5Qus8YBE2) |
+| Physical World AI: Geometry, Characteristics, and Multimodal Sensing | Inter-Sensor Delay as a Learnable Physical Characteristic |
+| Generalization for Time Series in Tight Settings | Self-Supervised Temporal Alignment of Multi-Sensor Time Series |
+| Real-Time Multimodal Conversational AI | [Learning the Temporal Offset Between Streams](https://openreview.net/forum?id=SwueoEU2LY) |
+
 ## Install
 
 ```
